@@ -37,7 +37,6 @@ Gemide rapor yazmak yavaş, tekrarlı ve çoğu zaman internetsiz ortamda yapıl
 
 - 🖥️ **Masaüstü** (Windows)
 - 🌐 **Web** (PWA)
-- 📱 **Mobil** (Android)
 - 🇹🇷 🇬🇧 Türkçe ve İngilizce arayüz
 
 ## Teknoloji
